@@ -1,5 +1,5 @@
 import { render, screen } from '@testing-library/react';
-import App from './App';
+import App from './ImageCarousel3D/ImageCarousel3D';
 
 test('renders learn react link', () => {
   render(<App />);
